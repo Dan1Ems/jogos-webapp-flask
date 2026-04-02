@@ -4,10 +4,10 @@ SECRET_KEY = 'alura'
 
 SQLALCHEMY_DATABASE_URI = \
     '{SGBD}://{usuario}:{senha}@{servidor}/{database}'.format(
-        SGBD = 'mysql+mysqlconnector',
+        SGBD = 'mysql+pymysql',
         usuario = 'root',
-        senha = 'daniel20081404',
-        servidor = '127.0.0.1',
+        senha = 'admin',
+        servidor = 'localhost',
         database = 'jogoteca'
     )
 
